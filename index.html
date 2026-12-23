@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b36">
+  <meta name="description" content="Mobile-friendly POSH Act 2013 and Code of Conduct training for Stanza Living employees.">
+  <title>POSH &amp; Code of Conduct | Training</title>
+  <style>
+    :root{color-scheme:light;--ink:#172d35;--muted:#60767c;--paper:#f5f4ed;--white:#fff;--teal:#086c68;--teal-dark:#064d4b;--lime:#d9ec9b;--coral:#df765b;--line:#dce4df;--shadow:0 12px 36px rgba(14,47,51,.1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:6rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--teal-dark);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.skip{position:absolute;left:-9999px;top:8px;background:#fff;padding:10px;z-index:10}.skip:focus{left:8px}.topbar{position:sticky;top:0;z-index:5;background:rgba(245,244,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:850;letter-spacing:-.03em}.brand span{color:var(--teal)}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}.navlinks a{color:var(--ink);text-decoration:none}.navlinks a:hover{color:var(--teal)}
+    .hero{background:var(--ink);color:#fff;padding:76px 0 70px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--teal);opacity:.28;right:-100px;top:-210px}.hero-inner{position:relative;z-index:1;max-width:760px}.eyebrow{font-size:.77rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--lime)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.5rem,7vw,5.2rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 22px;max-width:760px}.hero p{font-size:1.15rem;max-width:620px;color:#d4e0df}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:800;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:800}.button.secondary{background:transparent;color:#fff;border:1px solid #799092}.button:hover{transform:translateY(-1px)}
+    main{padding:42px 0 72px}.section{margin:0 0 42px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:18px}.kicker{color:var(--teal);font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;font-weight:850;margin-bottom:6px}h2{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.1;letter-spacing:-.04em;margin-bottom:6px}.lead{color:var(--muted);max-width:700px;margin-bottom:0}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.span4{grid-column:span 4}.span6{grid-column:span 6}.span12{grid-column:span 12}.card h3{margin:0 0 8px;font-size:1.18rem;line-height:1.2}.card p:last-child{margin-bottom:0}.card ul{padding-left:20px;margin:12px 0 0}.card li+li{margin-top:6px}.tag{display:inline-block;background:#e8f2e8;color:var(--teal-dark);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:850;border-radius:99px;padding:5px 9px;margin-bottom:12px}.number{font-size:2rem;color:var(--coral);font-weight:900;line-height:1;margin-bottom:12px}.callout{background:#e8f1db;border-left:5px solid var(--teal);border-radius:0 14px 14px 0;padding:16px 18px}.callout strong{color:var(--teal-dark)}.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.tile{background:var(--ink);color:#fff;padding:16px;border-radius:14px;min-height:130px}.tile b{display:block;color:var(--lime);font-size:1.7rem;line-height:1.1;margin-bottom:8px}.rule-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.rule{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.rule-num{color:var(--teal);font-weight:900;font-size:1.1rem;min-width:28px}.rule h3{font-size:1rem;margin:0 0 4px}.rule p{font-size:.92rem;color:var(--muted);margin:0}.scenario{border-top:4px solid var(--coral)}.scenario h3{margin-bottom:10px}.scenario dl{margin:0}.scenario dt{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;font-weight:850;color:var(--teal);margin-top:12px}.scenario dd{margin:2px 0 0}.channel{border-left:4px solid var(--teal)}.channel strong{display:block}.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:#fff;border-radius:14px;padding:18px;border:1px solid var(--line)}.step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--coral);font-weight:900;font-size:1.3rem;margin-bottom:8px}.step h3{margin:0 0 6px;font-size:1.02rem}.step p{margin:0;color:var(--muted);font-size:.93rem}
+    details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}summary{cursor:pointer;font-weight:800}summary:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:3px}.details-body{padding-top:12px;color:var(--muted)}.quiz{background:var(--ink);color:#fff;border-radius:22px;padding:clamp(20px,4vw,34px)}.quiz .lead{color:#d4e0df}.question{padding:18px 0;border-bottom:1px solid #456067}.question:last-of-type{border-bottom:0}.question legend{font-weight:750;margin-bottom:10px}.question label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:9px;cursor:pointer}.question label:hover{background:#1b3c45}.question input{margin-top:5px;accent-color:var(--lime)}.quiz .button{margin-top:18px}.result{margin:18px 0 0;padding:14px 16px;border-radius:12px;background:#244c4d;color:#fff}.notice{font-size:.87rem;color:var(--muted)}footer{background:#e9e9df;padding:28px 0;color:#52666b;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner p{margin:0;max-width:700px}.small{font-size:.88rem;color:var(--muted)}
+    @media(max-width:760px){.nav{align-items:flex-start;padding:12px 0;flex-direction:column}.navlinks{gap:12px;font-size:.82rem}.hero{padding:58px 0}.span4,.span6{grid-column:span 12}.tiles{grid-template-columns:repeat(2,1fr)}.tile:last-child{grid-column:span 2}.rule-list,.steps{grid-template-columns:1fr}.section-head{display:block}.wrap{width:min(100% - 28px,1120px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to training</a>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Training home">PEOPLE <span>&amp;</span> TRUST</a>
+      <nav class="navlinks" aria-label="Training sections">
+        <a href="#posh">POSH Act</a><a href="#conduct">Code of Conduct</a><a href="#speak-up">Speak up</a><a href="#quiz">Knowledge check</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="eyebrow">Employee learning session · India</div>
+      <h1>Do the right thing. Make work safer for everyone.</h1>
+      <p>A practical introduction to the POSH Act, 2013 and our Code of Conduct. Learn how to prevent harassment, handle everyday decisions responsibly, and raise a concern.</p>
+      <div class="actions"><a class="button" href="#posh">Start the session</a><a class="button secondary" href="#quiz">Take the knowledge check</a></div>
+    </div>
+  </section>
+  <main id="main" class="wrap">
+    <section class="section" aria-labelledby="outcomes-title">
+      <div class="section-head"><div><div class="kicker">Today’s session</div><h2 id="outcomes-title">What you’ll take away</h2></div><p class="lead">Everyone has a role in creating a respectful, safe, and fair workplace—whatever their role or seniority.</p></div>
+      <div class="grid">
+        <article class="card span4"><span class="tag">01 · Understand</span><h3>Recognise harassment</h3><p>Know what workplace sexual harassment can look like and where a concern can be raised.</p></article>
+        <article class="card span4"><span class="tag">02 · Practise</span><h3>Make sound decisions</h3><p>Apply honesty, respect, fairness, confidentiality, and approval processes to daily work.</p></article>
+        <article class="card span4"><span class="tag">03 · Act</span><h3>Speak up responsibly</h3><p>Report concerns through the right channel. You do not need to investigate them yourself.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="posh" aria-labelledby="posh-title">
+      <div class="section-head"><div><div class="kicker">Part one · Prevention of Sexual Harassment</div><h2 id="posh-title">POSH Act, 2013</h2></div></div>
+      <div class="grid">
+        <article class="card span6"><span class="tag">The purpose</span><h3>A safe, dignified workplace is a right</h3><p>The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 provides a framework to prevent and address sexual harassment of women at work in India. It covers workplaces broadly, including offices and work-related settings.</p><p class="small">This learning page is a practical introduction, not legal advice. Follow the Act, applicable rules, and current company policy if they differ or provide more detail.</p></article>
+        <article class="card span6"><span class="tag">What to recognise</span><h3>Unwelcome conduct of a sexual nature</h3><p>Examples may include unwelcome physical contact or advances, requests for sexual favours, sexually coloured remarks, showing pornography, or other unwelcome physical, verbal, or non-verbal conduct of a sexual nature.</p><p>Context matters. A single incident can be serious. If you feel unsafe or unsure, seek help through the reporting channels below.</p></article>
+        <article class="card span4"><div class="number">01</div><h3>Internal Committee (IC)</h3><p>Workplaces with 10 or more employees must constitute an Internal Committee. The IC receives and inquires into complaints under the Act.</p></article>
+        <article class="card span4"><div class="number">02</div><h3>Local Committee (LC)</h3><p>The district Local Committee can receive complaints where an establishment has fewer than 10 workers, or when the complaint is against the employer.</p></article>
+        <article class="card span4"><div class="number">03</div><h3>Time to make a complaint</h3><p>A written complaint is ordinarily made within 3 months of the incident (or the last incident in a series). The Committee may extend this by up to 3 more months for recorded reasons.</p></article>
+        <div class="span12 callout"><strong>Important:</strong> Conciliation may be considered only at the aggrieved woman’s request; monetary settlement cannot be the basis of conciliation. Not being able to substantiate a complaint does not, by itself, mean it was malicious.</div>
+      </div>
+      <details><summary>What happens after a complaint?</summary><div class="details-body"><p>The Committee explains the process, gives the parties an opportunity to be heard, and conducts an inquiry in line with the Act and applicable service rules. It submits its findings and recommendations to the employer or District Officer, as applicable. Interim relief may be available during an inquiry. The process should protect confidentiality; do not share identities, complaint details, or inquiry information with people who do not need to know.</p><p>Raise concerns in good faith and share what you know honestly. Do not retaliate against anyone for raising or participating in a concern. For support, contact the Internal Committee or another designated reporting channel.</p></div></details>
+    </section>
+
+    <section class="section" id="conduct" aria-labelledby="conduct-title">
+      <div class="section-head"><div><div class="kicker">Part two · Everyday conduct</div><h2 id="conduct-title">Our Code of Conduct</h2></div><p class="lead">The Code tells us how to conduct ourselves at work. Be honest. Be respectful. Be fair.</p></div>
+      <div class="callout" style="margin-bottom:16px"><strong>Not okay:</strong> cheating, taking bribes, hiding facts, misusing information, harassment, discrimination, or using your role for an improper personal benefit. The Code applies to every employee, whatever their role or seniority.</div>
+      <div class="rule-list">
+        <article class="rule"><div class="rule-num">01</div><div><h3>Be honest</h3><p>Tell the truth. Keep correct records.</p></div></article>
+        <article class="rule"><div class="rule-num">02</div><div><h3>Show respect</h3><p>Speak politely. Treat people fairly.</p></div></article>
+        <article class="rule"><div class="rule-num">03</div><div><h3>Declare personal links</h3><p>Disclose relationships that may affect a work decision.</p></div></article>
+        <article class="rule"><div class="rule-num">04</div><div><h3>No bribes</h3><p>Never ask for or accept money, gifts, commissions, or favours for your work.</p></div></article>
+        <article class="rule"><div class="rule-num">05</div><div><h3>Follow the process</h3><p>Follow company rules. Get approval when needed.</p></div></article>
+        <article class="rule"><div class="rule-num">06</div><div><h3>Protect information</h3><p>Keep resident, employee, and company information private.</p></div></article>
+        <article class="rule"><div class="rule-num">07</div><div><h3>Protect assets</h3><p>Use company money, equipment, and data only for approved work.</p></div></article>
+        <article class="rule"><div class="rule-num">08</div><div><h3>Keep work appropriate</h3><p>No harassment, discrimination, or unauthorised outside employment.</p></div></article>
+        <article class="rule"><div class="rule-num">09</div><div><h3>Work safely</h3><p>Follow safety rules. Report unsafe conditions.</p></div></article>
+        <article class="rule"><div class="rule-num">10</div><div><h3>Take responsibility</h3><p>Report suspected wrongdoing. Do not hide it.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="examples-title">
+      <div class="section-head"><div><div class="kicker">Put it into practice</div><h2 id="examples-title">Everyday situations</h2></div><p class="lead">Pause, be transparent, and use the approved process.</p></div>
+      <div class="grid">
+        <article class="card span6 scenario"><span class="tag">Honesty &amp; integrity</span><h3>A ₹300 taxi, a ₹600 bill</h3><dl><dt>What happened</dt><dd>A taxi costs ₹300. An employee submits a bill for ₹600 to get extra money.</dd><dt>What’s wrong</dt><dd>False information and an attempt to cheat the Company.</dd><dt>What to do</dt><dd>Submit the correct bill, attendance, and work details. Never change records to get money.</dd><dt>What may happen</dt><dd>Investigation, recovery of money, and disciplinary action; serious cases may lead to termination.</dd></dl></article>
+        <article class="card span6 scenario"><span class="tag">Bribery &amp; improper benefits</span><h3>A vendor offers a favour</h3><dl><dt>What happened</dt><dd>An employee asks a vendor for a 5% commission for a contract, or accepts an expensive gift for favouring that vendor.</dd><dt>What’s wrong</dt><dd>A personal benefit is tied to Company business.</dd><dt>What to do</dt><dd>Never ask for or accept money, commissions, gifts, or favours for your work.</dd><dt>What may happen</dt><dd>Investigation, disciplinary action, termination, and possible legal action.</dd></dl></article>
+        <article class="card span6 scenario"><span class="tag">Conflict of interest</span><h3>A contract for a relative</h3><dl><dt>What happened</dt><dd>An employee helps their brother’s housekeeping company win a contract and does not disclose the family connection.</dd><dt>What’s wrong</dt><dd>A hidden personal connection may create an unfair advantage.</dd><dt>What to do</dt><dd>Tell your manager or the concerned team. Do not influence the decision.</dd><dt>What may happen</dt><dd>The decision may be reviewed. Disciplinary action may follow, depending on the facts.</dd></dl></article>
+        <article class="card span6 scenario"><span class="tag">Honesty &amp; accountability</span><h3>A mistake gets hidden</h3><dl><dt>What happened</dt><dd>A property employee gets repairs done without approval, then changes records and creates a false approval.</dd><dt>What’s wrong</dt><dd>Company records were changed, a false document was created, and the truth was hidden.</dd><dt>What to do</dt><dd>Report a mistake honestly. Never change records or ask others to hide it.</dd><dt>What may happen</dt><dd>Everyone involved may be investigated and face disciplinary action.</dd></dl></article>
+        <article class="card span6 scenario"><span class="tag">Confidentiality</span><h3>Resident details stay private</h3><dl><dt>What happened</dt><dd>An employee shares a resident’s phone number or room details with an outsider without permission.</dd><dt>What’s wrong</dt><dd>Private information was shared with someone not authorised to receive it.</dd><dt>What to do</dt><dd>Share information only with authorised people, and only for approved work.</dd><dt>What may happen</dt><dd>Investigation, disciplinary action, termination, or legal action, depending on the breach.</dd></dl></article>
+        <article class="card span6"><span class="tag">Also not allowed at Stanza Living</span><h3>Keep boundaries clear</h3><ul><li>No unofficial parties with residents or visitors inside Stanza properties without prior written approval from the Functional Head.</li><li>No abusive language, threats, insults, or humiliating behaviour.</li><li>Do not offer money or personal benefits to government officials to speed up approvals or inspections.</li><li>Follow company policy on outside employment, discrimination, gifts, and favours.</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section" id="speak-up" aria-labelledby="speakup-title">
+      <div class="section-head"><div><div class="kicker">Part three · Raise a concern</div><h2 id="speakup-title">See something wrong? Speak up.</h2></div><p class="lead">You do not need to investigate it yourself. Share what you know through the correct channel. Do not ignore it or help hide it.</p></div>
+      <div class="grid">
+        <article class="card span4 channel"><strong>1 · Reporting manager</strong><p>Speak to your manager.</p></article>
+        <article class="card span4 channel"><strong>2 · Head of Department</strong><p>You can also raise it with your HOD.</p></article>
+        <article class="card span4 channel"><strong>3 · Disciplinary Committee</strong><p><a href="mailto:disciplinary.committee@stanzaliving.com">disciplinary.committee@stanzaliving.com</a></p><p class="small">Committee members: Surabhi Sanchita, Abhimanyu Kharb, Nitesh Mittal, Anik Khandelwal, Kamalapati Tiwari.</p></article>
+        <div class="span12 callout"><strong>Keep it confidential.</strong> Share only with the appropriate people. Include facts you know; do not circulate names, allegations, or investigation details in group chats or social media.</div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="consequences-title">
+      <div class="section-head"><div><div class="kicker">Accountability</div><h2 id="consequences-title">What may happen if rules are broken?</h2></div><p class="lead">Action depends on the facts, the seriousness of the violation, and the applicable company process.</p></div>
+      <div class="steps">
+        <article class="step"><h3>Investigation</h3><p>The Company may check what happened and speak to people involved.</p></article>
+        <article class="step"><h3>Warning</h3><p>A formal warning may be issued.</p></article>
+        <article class="step"><h3>Disciplinary action</h3><p>Action depends on the nature and seriousness of the matter.</p></article>
+        <article class="step"><h3>Recovery of money</h3><p>Wrongly claimed money or losses may be recovered, where applicable.</p></article>
+        <article class="step"><h3>Suspension or termination</h3><p>In serious cases, employment may be suspended or ended.</p></article>
+        <article class="step"><h3>Legal action</h3><p>Some matters may also lead to civil or criminal action.</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="remember-title">
+      <div class="section-head"><div><div class="kicker">Close the session</div><h2 id="remember-title">Five things to remember</h2></div></div>
+      <div class="tiles"><div class="tile"><b>01</b>Be honest. Always speak the truth.</div><div class="tile"><b>02</b>Respect everyone. Treat people fairly.</div><div class="tile"><b>03</b>Never take bribes or personal favours.</div><div class="tile"><b>04</b>Protect company and resident information.</div><div class="tile"><b>05</b>See something wrong? Speak up.</div></div>
+      <p class="lead" style="margin-top:18px"><strong>Do the right thing, even when nobody is watching.</strong></p>
+    </section>
+
+    <section class="section" id="quiz" aria-labelledby="quiz-title">
+      <div class="quiz">
+        <div class="kicker">Knowledge check · 5 questions</div><h2 id="quiz-title">What would you do?</h2><p class="lead">Choose one answer for each question. Your answers are checked in this browser only; they are not sent to or stored by a server.</p>
+        <form id="knowledge-check">
+          <fieldset class="question"><legend>1. A vendor offers you an expensive gift after you recommend them. What should you do?</legend><label><input type="radio" name="q1" value="a"> Accept it, since the decision is already made.</label><label><input type="radio" name="q1" value="b"> Decline it and raise the offer through the appropriate channel.</label></fieldset>
+          <fieldset class="question"><legend>2. You notice a colleague changed a bill to claim more money. What is the right response?</legend><label><input type="radio" name="q2" value="a"> Report what you know; do not change or hide records.</label><label><input type="radio" name="q2" value="b"> Ignore it if the amount is small.</label></fieldset>
+          <fieldset class="question"><legend>3. Someone tells you about unwelcome sexual comments at work. What should you do?</legend><label><input type="radio" name="q3" value="a"> Investigate the people involved yourself.</label><label><input type="radio" name="q3" value="b"> Listen respectfully and help them find the Internal Committee or another appropriate reporting channel.</label></fieldset>
+          <fieldset class="question"><legend>4. A resident’s contact details are useful to a friend. Can you share them?</legend><label><input type="radio" name="q4" value="a"> No. Share private information only with authorised people for approved work.</label><label><input type="radio" name="q4" value="b"> Yes, if the friend promises to keep it private.</label></fieldset>
+          <fieldset class="question"><legend>5. You have a family connection to a company being considered for a contract. What should you do?</legend><label><input type="radio" name="q5" value="a"> Keep quiet unless someone asks.</label><label><input type="radio" name="q5" value="b"> Disclose the connection and do not influence the decision.</label></fieldset>
+          <button class="button" type="submit">Check my answers</button>
+          <div class="result" id="quiz-result" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+      <p class="notice" style="margin-top:12px">This page does not collect names or completion records. For formal attendance or a recorded completion score, use your organisation’s approved learning system.</p>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><p>© Copyright 2020 – DTwelve Spaces Pvt. Ltd. Code of Conduct content reproduced with written authorization for this public training page. This page is an educational summary; the applicable law and current company policies take precedence.</p><p>Training: POSH Act, 2013 &amp; Code of Conduct</p></div></footer>
+  <script>
+    const form=document.getElementById('knowledge-check');
+    const result=document.getElementById('quiz-result');
+    const answers={q1:'b',q2:'a',q3:'b',q4:'a',q5:'b'};
+    form.addEventListener('submit',event=>{
+      event.preventDefault();
+      const data=new FormData(form);
+      const unanswered=Object.keys(answers).filter(question=>!data.has(question));
+      if(unanswered.length){result.hidden=false;result.textContent=`Please answer all ${Object.keys(answers).length} questions. ${unanswered.length} remaining.`;return;}
+      const score=Object.entries(answers).filter(([question,answer])=>data.get(question)===answer).length;
+      result.hidden=false;
+      result.textContent=score===5?`You scored ${score} out of 5. Great work—keep applying these principles.`:`You scored ${score} out of 5. Review the sections above and try again.`;
+    });
+  </script>
+</body>
+</html>
